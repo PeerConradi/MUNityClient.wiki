@@ -1,8 +1,8 @@
-# Resolution Editor
+# Resolution
 
 ## About
 
-The ResolutionEditor (Resa) is one of the main components of MUNity. It allows to write, read and interact with Resolution-Documents.
+A Resolution is a document that a committee can work with.
 
 ## General Resolution Structure
 
