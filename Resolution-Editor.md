@@ -20,5 +20,9 @@ The Preamble contains a list of Preamble Paragraphs.
 ### Operative Section
 The OperativeSection contains a list of Operative Paragraphs and the Amendments for this paragraph.
 
+#### Operative Paragraph
+
+An Operative Paragraph consists of the Text, it can have a list of sub paragraphs, a list of comments (Notices). You can give a paragraph a custom name.
+
 #### Virtual Paragraph
 A virtual Paragraph is any kind of paragraph that is not in the resolution may come because there is an Amendment hanging on it. The two types of amendments that could do that are the amendment to move a paragraph and the amendment to add a new paragraph.
